@@ -5,3 +5,7 @@ node_modules/
 worker-configuration.d.ts
 .DS_Store
 build/
+
+# Claude Code 專案設定（plugin 安裝寫在這裡，只留本機）
+.claude/settings.json
+.claude/settings.local.json
